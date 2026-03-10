@@ -1,0 +1,13 @@
+../Core/Src/main.c:96:20:TouchKeypad_GetSingleKey	5
+../Core/Src/main.c:123:13:TouchKeypad_PrintKeyEnum	13
+../Core/Src/main.c:143:26:TouchKeypad_ReadMask	3
+../Core/Src/main.c:166:17:TouchKeypad_GetStableMask	4
+../Core/Src/main.c:178:13:TouchKeypad_Init	1
+../Core/Src/main.c:197:5:_write	1
+../Core/Src/main.c:210:5:main	3
+../Core/Src/main.c:259:6:SystemClock_Config	4
+../Core/Src/main.c:310:13:MX_I2C2_Init	4
+../Core/Src/main.c:358:13:MX_ICACHE_Init	2
+../Core/Src/main.c:386:13:MX_LPUART1_UART_Init	5
+../Core/Src/main.c:434:13:MX_GPIO_Init	1
+../Core/Src/main.c:466:6:Error_Handler	1
